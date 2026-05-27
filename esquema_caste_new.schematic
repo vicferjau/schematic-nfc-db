@@ -1,0 +1,88 @@
+{"type":"textbox","x":0,"y":0,"z":"5","uuid":"19997013.522000","text":"LITERATURA","color":"#2d8cff","link":93398337.86800303,"shape":"round"}
+{"type":"textbox","x":-550,"y":-420,"z":"2","uuid":"39682867.176374","text":"EDAD MEDIA","color":"#8b5a2b","link":"19997013.522000","connection_type":"bezier","shape":"square"}
+{"type":"textbox","x":-1450,"y":-600,"z":"1","uuid":"57457562.464397","text":"Siglos XI y XII","color":"#c58b52","link":"39682867.176374","connection_type":"bezier"}
+{"type":"textbox","x":-1800,"y":-700,"z":"1","uuid":"33964842.338213","text":"Mester de juglaría","color":"#e0b27a","link":"57457562.464397","connection_type":"bezier"}
+{"type":"textbox","x":-1800,"y":-750,"z":"1","uuid":"20337770.748447","text":"Cantar del Mío Cid","color":"#f0c999","link":"33964842.338213","connection_type":"default"}
+{"type":"textbox","x":-1450,"y":-700,"z":"1","uuid":"93012145.741494","text":"Mester de clerecía","color":"#e0b27a","link":"57457562.464397","connection_type":"default"}
+{"type":"textbox","x":-1450,"y":-750,"z":"1","uuid":"99194373.959243","text":"Milagros de Nuestra Señora","color":"#f0c999","link":"93012145.741494","connection_type":"default"}
+{"type":"textbox","x":-1050,"y":-750,"z":"1","uuid":"14898832.547660","text":"Auto de los Reyes Magos","color":"#f0c999","link":98832081.15502337,"connection_type":"default"}
+{"type":"textbox","x":-1050,"y":-800,"z":"1","uuid":"new_teatro_med","text":"Teatro religioso medieval","color":"#ffd9b5","link":"14898832.547660","connection_type":"default"}
+{"type":"textbox","x":-550,"y":-600,"z":"1","uuid":"55191342.328908","text":"Siglo XIV","color":"#c58b52","link":"39682867.176374","connection_type":"default"}
+{"type":"textbox","x":-700,"y":-700,"z":"1","uuid":"83762167.296697","text":"Juan Ruiz","color":"#e0b27a","link":"55191342.328908","connection_type":"bezier"}
+{"type":"textbox","x":-700,"y":-750,"z":"1","uuid":"87795231.273127","text":"Libro de buen amor","color":"#f0c999","link":"83762167.296697","connection_type":"default"}
+{"type":"textbox","x":-400,"y":-700,"z":"1","uuid":"52113102.619942","text":"Don Juan Manuel","color":"#e0b27a","link":"55191342.328908","connection_type":"bezier"}
+{"type":"textbox","x":-400,"y":-750,"z":"1","uuid":"14243099.539090","text":"Conde Lucanor","color":"#f0c999","link":"52113102.619942","connection_type":"default"}
+{"type":"textbox","x":50,"y":-600,"z":"1","uuid":"26977890.162591","text":"Siglo XV","color":"#c58b52","link":"39682867.176374","connection_type":"bezier"}
+{"type":"textbox","x":-100,"y":-700,"z":"1","uuid":"71236552.380434","text":"Romancero","color":"#e0b27a","link":"26977890.162591","connection_type":"bezier"}
+{"type":"textbox","x":200,"y":-700,"z":"1","uuid":"47045897.380558","text":"Lírica popular","color":"#e0b27a","link":"26977890.162591","connection_type":"bezier"}
+{"type":"textbox","x":200,"y":-740,"z":"1","uuid":"43590202.472921","text":"Poesía culta","color":"#f0c999","link":"47045897.380558","connection_type":"default"}
+{"type":"textbox","x":50,"y":-900,"z":"1","uuid":"88126066.459182","text":"Coplas a la muerte","color":"#e0b27a","link":86064294.72726747,"connection_type":"bezier"}
+{"type":"textbox","x":50,"y":-980,"z":"1","uuid":"new_jorge_manrique","text":"Jorge Manrique","color":"#ffd9b5","link":-25758784.304921865,"connection_type":"default"}
+{"type":"textbox","x":350,"y":-900,"z":"1","uuid":"12916448.860254","text":"La Celestina","color":"#e0b17a","link":86064294.72726747,"connection_type":"bezier"}
+{"type":"textbox","x":350,"y":-940,"z":"1","uuid":"31781121.687057","text":"Fernando de Rojas","color":"#ffd9b5","link":"12916448.860254","connection_type":"default"}
+{"type":"textbox","x":1120,"y":-420,"z":"1.5","uuid":"51268210.898349","text":"RENACIMIENTO, ANTROPOCENTRISMO Y HUMANISMO","color":"#3ea34d","link":"19997013.522000","connection_type":"bezier","shape":"square"}
+{"type":"textbox","x":800,"y":-570,"z":"1","uuid":"40212803.830111","text":"Lírica","color":"#58b968","link":"51268210.898349","connection_type":"bezier"}
+{"type":"textbox","x":640,"y":-720,"z":"1","uuid":"27614528.878886","text":"1a Mitad","color":"#68d477","link":"40212803.830111","connection_type":"bezier"}
+{"type":"textbox","x":640,"y":-770,"z":"1","uuid":"86992838.739658","text":"Églogas de Garcilaso","color":"#91d99c","link":"27614528.878886","connection_type":"default"}
+{"type":"textbox","x":930,"y":-720,"z":"1","uuid":"29171232.928491","text":"2a Mitad","color":"#68d477","link":"40212803.830111","connection_type":"bezier"}
+{"type":"textbox","x":1140,"y":-950,"z":"1","uuid":"19594317.608435","text":"Cántico espiritual","color":"#91d99c","link":"new_misticisimo","connection_type":"default"}
+{"type":"textbox","x":1140,"y":-910,"z":"1","uuid":"new_misticisimo","text":"San Juan de la Cruz (Mística)","color":"#68d477","link":"29171232.928491","connection_type":"bezier"}
+{"type":"textbox","x":760,"y":-950,"z":"1","uuid":"new_fray_luis","text":"Oda a la vida retirada","color":"#91d99c","link":"new_ascetica","connection_type":"default"}
+{"type":"textbox","x":760,"y":-910,"z":"1","uuid":"new_ascetica","text":"Fray Luis de León (Ascética)","color":"#68d477","link":"29171232.928491","connection_type":"bezier"}
+{"type":"textbox","x":1380,"y":-570,"z":"1","uuid":"36532226.148318","text":"Lazarillo de Tormes","color":"#58b968","link":"51268210.898349","connection_type":"bezier"}
+{"type":"textbox","x":1240,"y":-720,"z":"1","uuid":"35894626.147163","text":"Novela picaresca","color":"#68d477","link":"36532226.148318","connection_type":"bezier"}
+{"type":"textbox","x":1900,"y":-720,"z":"1","uuid":"51281315.719846","text":"Narración realista","color":"#68d478","link":"36532226.148318","connection_type":"bezier"}
+{"type":"textbox","x":1550,"y":-720,"z":"1","uuid":"new_novela_idealista","text":"Novela idealista","color":"#68d477","link":"36532226.148318","connection_type":"bezier"}
+{"type":"textbox","x":1550,"y":-760,"z":"1","uuid":"new_caballerias","text":"Amadís de Gaula (Caballeras)","color":"#91d99c","link":"new_novela_idealista","connection_type":"default"}
+{"type":"textbox","x":1550,"y":-800,"z":"1","uuid":"new_pastoril","text":"La Diana (Pastoril)","color":"#91d99c","link":"new_novela_idealista","connection_type":"default"}
+{"type":"textbox","x":2130,"y":-570,"z":"1","uuid":"10323241.556715","text":"Cervantes","color":"#58b968","link":"51268210.898349","connection_type":"bezier"}
+{"type":"textbox","x":2130,"y":-610,"z":"1","uuid":"45404799.807807","text":"Don Quijote","color":"#91d99c","link":"10323241.556715","connection_type":"default"}
+{"type":"textbox","x":-650,"y":350,"z":"2","uuid":"61117698.121744","text":"BARROCO","color":"#8a2be2","link":"19997013.522000","connection_type":"bezier","shape":"square"}
+{"type":"textbox","x":-1000,"y":550,"z":"1","uuid":"84882478.842006","text":"Lírica","color":"#9b59ff","link":"61117698.121744","connection_type":"bezier"}
+{"type":"textbox","x":-1350,"y":700,"z":"1","uuid":"73960203.341800","text":"Lope de Vega","color":"#c8a0ff","link":"84882478.842006","connection_type":"bezier"}
+{"type":"textbox","x":-1000,"y":740,"z":"1","uuid":"27988181.886199","text":"Fábula de Polifemo y Galatea","color":"#dfc8ff","link":89890311.1080563,"connection_type":"default"}
+{"type":"textbox","x":-1000,"y":780,"z":"1","uuid":"new_culteranismo","text":"Culteranismo","color":"#eedfff","link":89890311.1080563,"connection_type":"default"}
+{"type":"textbox","x":-640,"y":700,"z":"1","uuid":"17192232.268790","text":"Francisco de Quevedo","color":"#c8a0ff","link":"84882478.842006","connection_type":"bezier"}
+{"type":"textbox","x":-640,"y":740,"z":"1","uuid":"new_conceptismo","text":"Conceptismo","color":"#dfc8ff","link":"17192232.268790","connection_type":"default"}
+{"type":"textbox","x":-640,"y":780,"z":"1","uuid":"new_buscon","text":"El Buscón (Prosa)","color":"#eedfff","link":"17192232.268790","connection_type":"default"}
+{"type":"textbox","x":-100,"y":550,"z":"1","uuid":"86454406.245581","text":"Teatro","color":"#9b59ff","link":"61117698.121744","connection_type":"bezier"}
+{"type":"textbox","x":-350,"y":740,"z":"1","uuid":"81242422.977319","text":"Fuenteovejuna","color":"#dfc8ff","link":53305307.44340348,"connection_type":"default"}
+{"type":"textbox","x":-100,"y":700,"z":"1","uuid":"88853122.548814","text":"Tirso de Molina","color":"#c8a0ff","link":"86454406.245581","connection_type":"default"}
+{"type":"textbox","x":-100,"y":740,"z":"1","uuid":"new_burlador","text":"El burlador de Sevilla","color":"#dfc8ff","link":"88853122.548814","connection_type":"default"}
+{"type":"textbox","x":190,"y":700,"z":"1","uuid":"46688230.807761","text":"Calderón de la Barca","color":"#c8a0ff","link":"86454406.245581","connection_type":"bezier"}
+{"type":"textbox","x":190,"y":740,"z":"1","uuid":"28462301.652774","text":"La vida es sueño","color":"#dfc8ff","link":"46688230.807761","connection_type":"default"}
+{"type":"textbox","x":650,"y":350,"z":"2","uuid":"58068127.323288","text":"ILUSTRACIÓN","color":"#eed744","link":"19997013.522000","connection_type":"bezier","shape":"square"}
+{"type":"textbox","x":1240,"y":500,"z":"1","uuid":"35934242.217662","text":"Prosa","color":"#ead542","link":"58068127.323288","connection_type":"bezier"}
+{"type":"textbox","x":820,"y":580,"z":"1","uuid":"new_ensayo","text":"Ensayo / Didáctica","color":"#feea67","link":"35934242.217662","connection_type":"bezier"}
+{"type":"textbox","x":820,"y":660,"z":"1","uuid":"new_feijoo","text":"Feijoo (Teatro crítico universal)","color":"#ffef85","link":"new_ensayo","connection_type":"default"}
+{"type":"textbox","x":820,"y":620,"z":"1","uuid":"new_jovellanos","text":"Jovellanos (Informe Ley Agraria)","color":"#ffef85","link":"new_ensayo","connection_type":"default"}
+{"type":"textbox","x":1640,"y":580,"z":"1","uuid":"new_satira","text":"Sátira","color":"#feea67","link":"35934242.217662","connection_type":"bezier"}
+{"type":"textbox","x":1640,"y":620,"z":"1","uuid":"new_cadalso","text":"José Cadalso (Cartas marruecas)","color":"#ffef85","link":"new_satira","connection_type":"default"}
+{"type":"textbox","x":1240,"y":580,"z":"1","uuid":"new_fabulas","text":"Fábulas","color":"#feea67","link":"35934242.217662","connection_type":"default"}
+{"type":"textbox","x":1240,"y":660,"z":"1","uuid":"new_iriarte","text":"Iriarte (Fábulas literarias)","color":"#ffef85","link":"new_fabulas","connection_type":"default"}
+{"type":"textbox","x":1240,"y":620,"z":"1","uuid":"new_samaniego","text":"Samaniego (Fábulas morales)","color":"#ffef85","link":"new_fabulas","connection_type":"default"}
+{"type":"textbox","x":430,"y":500,"z":"1","uuid":"25207715.873709","text":"Teatro","color":"#edd643","link":"58068127.323288","connection_type":"bezier"}
+{"type":"textbox","x":430,"y":580,"z":"1","uuid":"new_neoclasicismo","text":"Neoclasicismo","color":"#ffef85","link":"25207715.873709","connection_type":"default"}
+{"type":"textbox","x":430,"y":620,"z":"1","uuid":"new_moratin","text":"Fernández de Moratín","color":"#ffef85","link":"new_neoclasicismo","connection_type":"default"}
+{"type":"textbox","x":430,"y":660,"z":"1","uuid":"new_si_ninas","text":"El sí de las niñas","color":"#ffef85","link":"new_moratin","connection_type":"default"}
+{"type":"textbox","x":1300,"y":-10,"z":"2","uuid":"85693266.175801","text":"ROMANTICISMO","color":"#d64545","link":"19997013.522000","connection_type":"default","shape":"square"}
+{"type":"textbox","x":1700,"y":150,"z":"1","uuid":"78809485.578381","text":"Prosa romántica","color":"#e26565","link":"85693266.175801","connection_type":"default"}
+{"type":"textbox","x":2040,"y":150,"z":"1","uuid":"new_costumbrismo","text":"Costumbrismo / Articulismo","color":"#ff7a7a","link":"78809485.578381","connection_type":"default"}
+{"type":"textbox","x":2500,"y":150,"z":"1","uuid":"new_larra","text":"Mariano José de Larra (Artículos)","color":"#ffa3a3","link":"new_costumbrismo","connection_type":"default"}
+{"type":"textbox","x":1700,"y":0,"z":"1","uuid":"19598062.919092","text":"Teatro","color":"#e26565","link":"85693266.175801","connection_type":"default"}
+{"type":"textbox","x":1900,"y":0,"z":"1","uuid":"new_drama_rom","text":"Drama romántico","color":"#ff7a7a","link":"19598062.919092","connection_type":"default"}
+{"type":"textbox","x":2290,"y":-30,"z":"1","uuid":"new_zorrilla","text":"José Zorrilla (Don Juan Tenorio)","color":"#ffa3a3","link":"new_drama_rom","connection_type":"default"}
+{"type":"textbox","x":2290,"y":20,"z":"1","uuid":"new_rivas","text":"Duque de Rivas (Don Álvaro)","color":"#ffa3a3","link":"new_drama_rom","connection_type":"default"}
+{"type":"textbox","x":1700,"y":-150,"z":"1","uuid":"64911186.530412","text":"Lírica","color":"#e26565","link":"85693266.175801","connection_type":"default"}
+{"type":"textbox","x":2050,"y":-190,"z":"1","uuid":"new_espronceda","text":"José de Espronceda (Canción del pirata)","color":"#ffa3a3","link":"64911186.530412","connection_type":"default"}
+{"type":"textbox","x":2050,"y":-150,"z":"1","uuid":"new_becquer","text":"Gustavo Adolfo Bécquer (Rimas y Leyendas)","color":"#ffa3a3","link":"64911186.530412","connection_type":"default"}
+{"type":"textbox","x":2040,"y":-110,"z":"1","uuid":"new_rosalia","text":"Rosalía de Castro (Cantares gallegos)","color":"#ffa3a3","link":"64911186.530412","connection_type":"default"}
+{"type":"workspace","title":"Esquema Literatura"}
+{"type":"textbox","x":-1050,"y":-700,"z":"1","uuid":98832081.15502337,"text":"Teatro","color":"#e0b27a","link":"57457562.464397","connection_type":"bezier"}
+{"type":"textbox","x":0,"y":-100,"z":"1.5","uuid":40498163.234111756,"text":"Víctor Ferrando Jaumà","color":"#2d8cff","link":93398337.86800303,"shape":"none"}
+{"type":"textbox","x":50,"y":-940,"z":"1","uuid":-25758784.304921865,"text":"de su padre","color":"#e0b27a","link":"88126066.459182","connection_type":"default"}
+{"type":"textbox","x":-200,"y":-800,"z":"1","uuid":37897148.86344692,"text":"Viejo","color":"#f0c999","link":"71236552.380434","connection_type":"bezier"}
+{"type":"textbox","x":0,"y":-800,"z":"1","uuid":95962561.7987419,"text":"Nuevo","color":"#f0c999","link":"71236552.380434","connection_type":"bezier"}
+{"type":"textbox","x":200,"y":-780,"z":"1","uuid":86064294.72726747,"text":"o de cancionero","color":"#f0c999","link":"43590202.472921","connection_type":"default"}
+{"type":"textbox","x":-1000,"y":700,"z":"1","uuid":89890311.1080563,"text":"Luís de Góngora","color":"#c8a0ff","link":"84882478.842006","connection_type":"default"}
+{"type":"textbox","x":-350,"y":700,"z":"1","uuid":53305307.44340348,"text":"Lope de Vega","color":"#c8a0ff","link":"86454406.245581","connection_type":"bezier"}
